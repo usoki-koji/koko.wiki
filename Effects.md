@@ -22,4 +22,25 @@ This is the only effect that support more than a filter due to attribute begin a
 **player/forge**
 > Affects which items can be forged/repaired by the player.
 
-#
+***
+
+## Effects Filters
+There is 4 types of filters.
+
+**filter/above**
+> Applies when the level is equals or above the specified number.<br>
+> Supported by: **player/attribute**
+
+**filter/range**
+> Applies when the level is above X number and bellow Y number.<br>
+> Supported by: **player/attribute**
+
+**filter/above**
+> Applies when the level is equals or bellow the specified number.<br>
+> Supported by: **player/attribute**
+
+**filter/blocked**
+> Applies while the level is bellow the specified number.<br>
+> Supported by: **player/item_use**, **player/item_attack**, **player/item_consume**, **player/craft** and **player/forge**.
+
+
