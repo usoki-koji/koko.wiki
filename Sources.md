@@ -1,5 +1,6 @@
 Sources are a way to give player experience by doing something, such as crafting, killing mobs, breaking blocks and more. Koko supports a great amount of experience sources.
 
+### Sources Inputs
 **block/interact**
 > Applies when player interact with the specified block.
 
@@ -51,4 +52,27 @@ Sources are a way to give player experience by doing something, such as crafting
 **player/died**
 > Applies when player died.
 
+### All sources fields
+```
+{
+    "filters": Array<Filter>, // Filters list that must be processed.
+    "alwaysApply": Boolean // If the source must always applies, if true filters will not be considered.
+}
+```
+
+### Sources Filters
+Sources support two type of filters.
+
+Whitelist and Blacklist.
+
+Each filter has the following fields.
+```
+{
+    "type": String, // Filter type. (Allowed: whitelist | blacklist)
+    "target": String, // Target resource location. Can be an item, tag or entity.
+    "priority": Int, // Optional field, defines in which priority the filter must be applied, higger = first.
+    "xp": Double, // Experience given by the filter. How much experience the source must give if the current filter is applied.
+    "inverse": Boolean // Inverse operation. If the filter must remove experience if it gets applied. If you don't want to use this making "xp" negative is valid as well.
+}
+```
 
