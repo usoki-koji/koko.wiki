@@ -1,3 +1,4 @@
+
 Effects are a way to affect directly the player gameplay by giving or taking something from them.
 
 The following effects are supported by Koko.
@@ -20,3 +21,5 @@ This is the only effect that support more than a filter due to attribute begin a
 
 **player/forge**
 > Affects which items can be forged/repaired by the player.
+
+#
