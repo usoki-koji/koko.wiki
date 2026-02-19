@@ -53,9 +53,9 @@ Sources are a way to give player experience by doing something, such as crafting
 > Applies when player died.
 
 ### All sources fields
-```
+```json
 {
-    "filters": Array<Filter>, // Filters list that must be processed.
+    "filters": Array<Filter>, // Filters. Which filters must be processed.
     "alwaysApply": Boolean // If the source must always applies, if true filters will not be considered.
 }
 ```
@@ -66,7 +66,7 @@ Sources support two type of filters.
 Whitelist and Blacklist.
 
 Each filter has the following fields.
-```
+```json
 {
     "type": String, // Filter type. (Allowed: whitelist | blacklist)
     "target": String, // Target resource location. Can be an item, tag or entity.
