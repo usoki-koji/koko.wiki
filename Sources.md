@@ -7,7 +7,7 @@ Sources are a way to give player experience by doing something, such as crafting
 > Applies when player places the specified block.
 
 **block/break**
-> GApplies when player breaks the specified block.
+> Applies when player breaks the specified block.
 
 **entity/interact**
 > Applies when player interact with the specified entity.
@@ -31,10 +31,10 @@ Sources are a way to give player experience by doing something, such as crafting
 > Applies when the player forge/repair the specified item.
 
 **player/attacked**
-> Gives xp when the player attack the specified entity.
+> Applies when the player attack the specified entity.
 
 **player/item_use**
-> Gives xp when player use the specified item. This isn't about consume items like foods! 
+> Applies when player use the specified item. This isn't about consume items like foods! 
 
 **player/consumed**
 > Applies when player consumes the specified item, like foods and bottles.
