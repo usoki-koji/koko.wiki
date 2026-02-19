@@ -61,9 +61,7 @@ Sources are a way to give player experience by doing something, such as crafting
 ```
 
 ### Sources Filters
-Sources support two type of filters.
-
-Whitelist and Blacklist.
+Sources support two type of filters. Whitelist and Blacklist.
 
 Each filter has the following fields.
 ```json
