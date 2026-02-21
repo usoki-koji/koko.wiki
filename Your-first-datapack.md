@@ -23,16 +23,13 @@ This is the default pattern.
   "icon": "lantern",
   // This must be a valid item resource location!
   
-  "min_level": 0,
-  // Minimal level for that skill
-  
   "default_xp": 0,
   // Default xp when the player join world for first time. This isn't the same of level!
   
   "max_level": 10,
   // Max level for that skill
   
-  "overclocked_max_level": 20
+  "unlocked_max_level": 20
   // This a special level that can only be unlocked by code. 
   // Useful to restrict player to "max_level" until they complete some challenge.
 }
