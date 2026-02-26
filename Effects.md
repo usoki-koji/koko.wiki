@@ -95,7 +95,7 @@ If you want multiples spell levels to multiples levels, you need to use more tha
 ### Curios
 
 **player/curios_use**
-> Affects which items can be forged/repaired by the player.
+> Affects which items can be equipped in curios slots.
 ```json
 {
   "type": "player/curios_use",
